@@ -1,0 +1,24 @@
+Aarav Mehta
+Senior Backend Engineer
+
+Education
+B.Tech in Computer Science, IIT Bombay, 2017
+
+Experience
+
+Senior Backend Engineer, PayServe (Mar 2021 - Present)
+- Led design and development of REST APIs in Django and Django REST Framework
+  powering a payments platform handling 2M+ requests per day.
+- Architected and deployed microservices on AWS using EC2, S3, and RDS
+  (PostgreSQL), cutting p95 latency by 40%.
+- Mentored a team of four engineers and owned the API design review process.
+- Containerized services with Docker for reproducible deployments.
+
+Backend Engineer, Shopwave (Jul 2017 - Feb 2021)
+- Built and scaled Django REST APIs for an e-commerce catalog of 500k SKUs.
+- Migrated the primary datastore to PostgreSQL and tuned query performance.
+- Deployed and monitored services on AWS EC2.
+
+Skills
+Python, Django, Django REST Framework, AWS (EC2, S3, RDS), PostgreSQL, Docker,
+REST API design, Git

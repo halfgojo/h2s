@@ -1,0 +1,73 @@
+# Redrob Hackathon — Submission Metadata
+# Team-identity fields are placeholders — FILL THESE IN before submitting.
+
+team_name: "TODO-your-team-name"
+
+primary_contact:
+  name: "TODO"
+  email: "TODO@example.com"
+  phone: "+91-XXXXXXXXXX"
+
+team_members:
+  - name: "TODO"
+    email: "TODO@example.com"
+    role: "Team Lead"
+
+# ----------------------------------------------------------------------------
+# Code and reproducibility
+# ----------------------------------------------------------------------------
+github_repo: "TODO-https://github.com/your/repo"
+sandbox_link: "TODO-hosted demo (the React app in frontend/ can serve as this)"
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+# Verified: ranks the full 100K pool and writes a validator-clean top-100 CSV
+# in ~20s on CPU, no network, no LLM, no GPU.
+
+# ----------------------------------------------------------------------------
+# Compute environment
+# ----------------------------------------------------------------------------
+compute:
+  platform: "MacBook (Apple Silicon)"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.12"
+  os: "macOS 14"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+# ----------------------------------------------------------------------------
+# AI tools declaration (transparency only — declared use is not penalized)
+# ----------------------------------------------------------------------------
+ai_tools_used:
+  - "Claude"
+ai_usage_summary: |
+  Used Claude (Claude Code) for data analysis, architecture discussion, and
+  implementing the ranker. No candidate data was sent to any hosted LLM during
+  the ranking step — rank.py is pure standard library and runs fully offline.
+
+# ----------------------------------------------------------------------------
+# Approach summary
+# ----------------------------------------------------------------------------
+methodology_summary: |
+  Deterministic, rule-based ranker (pure stdlib, offline, ~20s for 100K on CPU).
+  The skills[] array is near-uniform random noise — a keyword-stuffer trap — so
+  we ignore raw skill counts. The decisive signal is ROLE FIT from current and
+  past job titles (AI/ML/NLP/IR/search/recsys roles score high; non-engineering
+  "honeypot" titles like HR Manager or Graphic Designer are hard-suppressed).
+  A second signal scores the free-text summary and role descriptions against a
+  retrieval/ranking/NLP/production lexicon (with negatives for framework-only,
+  pure-research, and CV/speech-only profiles). Experience (5-9y band, ML-role
+  months), company pedigree (services-firm penalty), and India Tier-1 location
+  round out a weighted base score. Redrob behavioral signals (activity,
+  recruiter-response rate, availability, verification) apply only as a bounded
+  multiplier [0.78-1.10] — they modify, never decide. Reasoning is data-filled
+  from each candidate's own profile (no hallucination, all 100 unique).
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true

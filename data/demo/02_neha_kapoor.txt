@@ -1,0 +1,20 @@
+Neha Kapoor
+Backend Developer
+
+Education
+B.E. in Computer Science, BITS Pilani, 2022
+
+Experience
+
+Backend Developer, FinEdge (Jun 2023 - Present)
+- Developed REST APIs using Django and Django REST Framework for a lending
+  platform serving 80,000 users.
+- Deployed services on AWS EC2 and S3 with PostgreSQL on RDS.
+- Designed clean, versioned REST endpoints and wrote integration tests.
+
+Software Engineer Intern, FinEdge (Jul 2022 - May 2023)
+- Built internal Django tools and contributed to the core API.
+- Wrote PostgreSQL queries and optimized slow report endpoints.
+
+Skills
+Python, Django, Django REST Framework, AWS, PostgreSQL, REST API design, Git

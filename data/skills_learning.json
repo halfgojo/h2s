@@ -1,0 +1,83 @@
+{
+  "python": [
+    {"title": "Python for Everybody (Coursera)", "url": "https://www.coursera.org/specializations/python"},
+    {"title": "Official Python Tutorial", "url": "https://docs.python.org/3/tutorial/"}
+  ],
+  "django": [
+    {"title": "Django Official Tutorial", "url": "https://docs.djangoproject.com/en/stable/intro/tutorial01/"},
+    {"title": "Django for Beginners (book)", "url": "https://djangoforbeginners.com/"}
+  ],
+  "rest": [
+    {"title": "Django REST Framework Quickstart", "url": "https://www.django-rest-framework.org/tutorial/quickstart/"},
+    {"title": "REST API Design Best Practices", "url": "https://restfulapi.net/"}
+  ],
+  "aws": [
+    {"title": "AWS Cloud Practitioner Essentials", "url": "https://aws.amazon.com/training/digital/aws-cloud-practitioner-essentials/"},
+    {"title": "AWS Getting Started Hands-On Tutorials", "url": "https://aws.amazon.com/getting-started/hands-on/"}
+  ],
+  "azure": [
+    {"title": "Microsoft Learn: Azure Fundamentals", "url": "https://learn.microsoft.com/en-us/training/paths/azure-fundamentals/"}
+  ],
+  "gcp": [
+    {"title": "Google Cloud Skills Boost", "url": "https://www.cloudskillsboost.google/"}
+  ],
+  "docker": [
+    {"title": "Docker Get Started", "url": "https://docs.docker.com/get-started/"},
+    {"title": "Play with Docker Classroom", "url": "https://training.play-with-docker.com/"}
+  ],
+  "kubernetes": [
+    {"title": "Kubernetes Basics (Interactive)", "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/"}
+  ],
+  "postgres": [
+    {"title": "PostgreSQL Tutorial", "url": "https://www.postgresqltutorial.com/"}
+  ],
+  "mysql": [
+    {"title": "MySQL Tutorial", "url": "https://www.mysqltutorial.org/"}
+  ],
+  "mongodb": [
+    {"title": "MongoDB University: Basics", "url": "https://learn.mongodb.com/"}
+  ],
+  "react": [
+    {"title": "React Official Tutorial", "url": "https://react.dev/learn"},
+    {"title": "Scrimba: Learn React", "url": "https://scrimba.com/learn/learnreact"}
+  ],
+  "vue": [
+    {"title": "Vue.js Official Guide", "url": "https://vuejs.org/guide/introduction.html"}
+  ],
+  "angular": [
+    {"title": "Angular Tour of Heroes", "url": "https://angular.io/tutorial"}
+  ],
+  "nodejs": [
+    {"title": "Node.js Official Guides", "url": "https://nodejs.org/en/learn"}
+  ],
+  "flask": [
+    {"title": "Flask Mega-Tutorial", "url": "https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world"}
+  ],
+  "fastapi": [
+    {"title": "FastAPI Official Tutorial", "url": "https://fastapi.tiangolo.com/tutorial/"}
+  ],
+  "tensorflow": [
+    {"title": "TensorFlow Tutorials", "url": "https://www.tensorflow.org/tutorials"}
+  ],
+  "pytorch": [
+    {"title": "PyTorch 60-Minute Blitz", "url": "https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html"}
+  ],
+  "scikit-learn": [
+    {"title": "scikit-learn Getting Started", "url": "https://scikit-learn.org/stable/getting_started.html"}
+  ],
+  "graphql": [
+    {"title": "How to GraphQL", "url": "https://www.howtographql.com/"}
+  ],
+  "go": [
+    {"title": "A Tour of Go", "url": "https://go.dev/tour/"}
+  ],
+  "java": [
+    {"title": "Java Programming MOOC (Helsinki)", "url": "https://java-programming.mooc.fi/"}
+  ],
+  "javascript": [
+    {"title": "MDN JavaScript Guide", "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"}
+  ],
+  "typescript": [
+    {"title": "TypeScript Handbook", "url": "https://www.typescriptlang.org/docs/handbook/intro.html"}
+  ]
+}

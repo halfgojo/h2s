@@ -1,0 +1,26 @@
+{
+  "Senior Backend Engineer (Python)": {
+    "Aarav Mehta": 3,
+    "Neha Kapoor": 1,
+    "Rohan Iyer": 1,
+    "Vikram Singh": 1,
+    "Sana Khan": 0,
+    "Meera Nair": 0
+  },
+  "Senior Frontend Engineer": {
+    "Aarav Mehta": 1,
+    "Neha Kapoor": 0,
+    "Rohan Iyer": 0,
+    "Vikram Singh": 0,
+    "Sana Khan": 0,
+    "Meera Nair": 1
+  },
+  "Cloud Platform Engineer": {
+    "Aarav Mehta": 3,
+    "Neha Kapoor": 1,
+    "Rohan Iyer": 1,
+    "Vikram Singh": 1,
+    "Sana Khan": 0,
+    "Meera Nair": 0
+  }
+}

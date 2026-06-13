@@ -1,0 +1,22 @@
+Priya Sharma
+Backend Software Engineer
+
+Education
+B.Tech in Computer Science, National Institute of Technology, 2019
+
+Experience
+
+Backend Engineer, Finlytics Pvt Ltd (Jan 2021 - Present)
+- Developed REST APIs using Django and Django REST Framework for a fintech
+  platform serving 50,000+ users.
+- Deployed and managed microservices on AWS EC2 and S3, with PostgreSQL as
+  the primary datastore.
+- Containerized internal tools with Docker to streamline local development.
+
+Software Developer, Codeworks Solutions (Jul 2019 - Dec 2020)
+- Built backend systems and internal tooling in Python for a logistics
+  client.
+- Wrote RESTful APIs and integrated third-party payment gateways.
+
+Skills
+Python, Django, Django REST Framework, AWS (EC2, S3), PostgreSQL, Docker, Git

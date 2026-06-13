@@ -1,0 +1,17 @@
+Vikram Singh
+Java Backend Developer
+
+Education
+B.Tech in Computer Science, VIT Vellore, 2019
+
+Experience
+
+Java Backend Developer, Enterprise Systems Ltd (Aug 2019 - Present)
+- Built enterprise REST services using Java and Spring Boot for a banking
+  client with strict SLAs.
+- Designed and maintained Oracle and MySQL database schemas.
+- Deployed applications to on-premise WebLogic servers.
+- Wrote unit and integration tests with JUnit.
+
+Skills
+Java, Spring Boot, Hibernate, Oracle, MySQL, REST API design, Maven, Git

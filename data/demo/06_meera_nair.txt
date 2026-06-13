@@ -1,0 +1,16 @@
+Meera Nair
+Frontend Engineer
+
+Education
+B.Tech in Information Technology, NIT Calicut, 2023
+
+Experience
+
+Frontend Engineer, Brightly (Aug 2023 - Present)
+- Built responsive single-page applications in React and JavaScript.
+- Implemented component libraries and state management for a SaaS dashboard.
+- Consumed REST APIs from the browser and handled client-side caching.
+- Collaborated with backend engineers on API shapes.
+
+Skills
+React, JavaScript, TypeScript, HTML, CSS, Node.js, REST API design, Git, Figma

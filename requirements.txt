@@ -1,0 +1,21 @@
+# Core (golden test runs on numpy alone)
+numpy
+
+# Production embeddings (swap SimpleEmbedder -> STEmbedder)
+sentence-transformers
+
+# LLM parsing (jd_parser / resume_parser)
+groq
+
+# Resume text extraction
+pypdf
+python-docx
+
+# Phase 4 -- FastAPI layer
+fastapi
+uvicorn
+python-multipart
+httpx          # needed for fastapi.testclient.TestClient
+
+# Phase 5+ (not needed yet)
+# sqlalchemy

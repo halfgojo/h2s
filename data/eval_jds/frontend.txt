@@ -1,0 +1,13 @@
+Senior Frontend Engineer (React)
+
+We need a senior frontend engineer to build and own our customer-facing web app.
+
+Requirements:
+- 3+ years building production single-page applications with React.
+- Strong JavaScript and TypeScript; deep understanding of component design.
+- Experience consuming REST APIs and managing client-side state.
+- Solid HTML and CSS fundamentals; responsive, accessible UI.
+- Bachelor's degree or equivalent practical experience.
+
+Nice to have:
+- Node.js for tooling or light backend work.

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Environment / secrets
+.env
+.env.local
+*.env
+!*.env.example
+
+# LLM response cache (regenerable)
+data/.llm_cache/
+
+# OS
+.DS_Store
+
+# Challenge dataset — 465 MB, provided separately, exceeds GitHub file limits.
+# Not our work; reproduce by placing candidates.jsonl back in this folder.
+\[PUB\] India_runs_data_and_ai_challenge/

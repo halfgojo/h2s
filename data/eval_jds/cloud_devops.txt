@@ -1,0 +1,14 @@
+Cloud Platform Engineer
+
+We are looking for a platform engineer to run our cloud infrastructure and
+deployment pipelines.
+
+Requirements:
+- 4+ years operating production services on a major cloud (AWS preferred).
+- Hands-on with containers: Docker and Kubernetes.
+- Strong Linux and scripting (Python or Go).
+- Experience designing CI/CD and infrastructure-as-code.
+- Bachelor's degree in a technical field.
+
+Nice to have:
+- Experience with relational databases (PostgreSQL or MySQL).

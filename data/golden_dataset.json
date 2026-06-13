@@ -1,0 +1,51 @@
+{
+  "jd": {
+    "title": "Python Django Developer",
+    "required_skills": ["python", "django", "aws"],
+    "nice_to_have_skills": ["docker"],
+    "skill_importance": {"python": 1.0, "django": 1.0, "aws": 0.7},
+    "min_experience_years": 3,
+    "required_education": "bachelor",
+    "requirements": [
+      {"text": "experienced python backend developer", "importance": 1.0},
+      {"text": "build web applications and rest apis with django", "importance": 1.0},
+      {"text": "deploy and manage services on aws cloud", "importance": 0.7}
+    ]
+  },
+  "candidates": [
+    {
+      "name": "Candidate A",
+      "skills": ["python", "django", "aws"],
+      "total_experience_years": 4,
+      "highest_education": "bachelor",
+      "chunks": [
+        "Developed REST APIs using Django for 50k users",
+        "Deployed microservices on AWS EC2 and S3",
+        "Built backend systems in Python over 4 years"
+      ]
+    },
+    {
+      "name": "Candidate B",
+      "skills": ["python", "flask", "docker", "azure"],
+      "total_experience_years": 2,
+      "highest_education": "bachelor",
+      "chunks": [
+        "Built web APIs using Flask and Python",
+        "Containerized applications with Docker",
+        "Deployed services on Microsoft Azure",
+        "2 years of Python backend experience"
+      ]
+    },
+    {
+      "name": "Candidate C",
+      "skills": ["java", "spring"],
+      "total_experience_years": 3,
+      "highest_education": "bachelor",
+      "chunks": [
+        "Developed enterprise applications with Java and Spring Boot",
+        "3 years of backend development in Java"
+      ]
+    }
+  ],
+  "expected_order": ["Candidate A", "Candidate B", "Candidate C"]
+}

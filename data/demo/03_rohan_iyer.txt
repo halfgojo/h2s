@@ -1,0 +1,21 @@
+Rohan Iyer
+Backend Engineer
+
+Education
+B.Sc. in Information Technology, University of Pune, 2016
+
+Experience
+
+Backend Engineer, LogiTrack (Jan 2018 - Present)
+- Built and maintained REST APIs in Python using the Flask framework for a
+  logistics platform with 1M+ shipments tracked.
+- Deployed and managed services on Microsoft Azure (App Service, Blob Storage).
+- Designed relational schemas and ran them on MySQL.
+- Integrated third-party carrier APIs and built a webhook pipeline.
+
+Software Developer, NetCore (Aug 2016 - Dec 2017)
+- Developed backend services in Python and wrote RESTful endpoints.
+- Maintained MySQL databases and batch ETL jobs.
+
+Skills
+Python, Flask, REST API design, Microsoft Azure, MySQL, Git, Linux

@@ -1,0 +1,18 @@
+Sana Khan
+Aspiring Software Professional
+
+Education
+Diploma in Computer Applications, 2024
+
+Experience
+
+Trainee, TechBridge Solutions (Jan 2025 - Present)
+- Worked on various projects and assisted the team with daily tasks.
+- Participated in meetings and helped document processes.
+- Supported senior staff and learned about software workflows.
+
+Skills
+Python, Django, Django REST Framework, AWS, EC2, S3, RDS, PostgreSQL, MySQL,
+MongoDB, Docker, Kubernetes, React, Angular, Vue, Node.js, Flask, FastAPI,
+TensorFlow, PyTorch, REST API, GraphQL, Java, Spring Boot, Go, Rust, C++,
+machine learning, deep learning, cloud computing, microservices, DevOps

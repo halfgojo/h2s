@@ -1,0 +1,16 @@
+Senior Backend Engineer (Python)
+
+We are hiring a senior backend engineer to own and scale the REST APIs behind
+our product. You will design services, mentor engineers, and drive our cloud
+infrastructure.
+
+Requirements:
+- 4+ years of professional backend development in Python.
+- Strong, hands-on experience with Django and the Django REST Framework.
+- Must have production experience deploying services on AWS (EC2, S3, RDS).
+- Solid REST API design and relational databases (PostgreSQL).
+- Bachelor's degree in Computer Science or equivalent.
+
+Nice to have:
+- Docker and containerized deployments are a plus.
+- Some React for occasional frontend work is a bonus.
